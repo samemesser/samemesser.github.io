@@ -103,3 +103,13 @@ footer .home-links { margin: 0 0 16px; padding-top: 0; border-top: none; }
 .paper-links a { color: var(--accent); }
 .abstract-toggle { display: block; margin-top: 6px; }
 .paper.open .abstract-toggle { margin-bottom: 6px; }
+
+/* CV link: the letters "CV" instead of an icon, downloads the PDF */
+.home-links { align-items: center; }
+.home-links a.cv-link {
+  width: auto; height: auto; overflow: visible;
+  font-size: 17px; line-height: 1; font-weight: 700; letter-spacing: 0.04em;
+  color: var(--muted); background: none;
+  -webkit-mask: none; mask: none;
+}
+.home-links a.cv-link:hover { color: var(--accent); background: none; }
