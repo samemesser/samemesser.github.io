@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research | Samuel Messer</title>
+  <meta name="description" content="Personal site of Samuel Messer.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">Samuel Messer</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="research.html" class="active">Research</a>
+      <a href="cv.html">CV</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h1 class="page-title">Research</h1>
+    </section>
+
+    <section>
+      <h2>Working Papers</h2>
+      <article class="paper">
+        <h3 class="paper-title">Title of Working Paper One</h3>
+        <p class="paper-meta">with <a href="https://example.com/coauthor1">Coauthor One</a> and <a href="https://example.com/coauthor2">Coauthor Two</a> [<a href="https://www.dropbox.com/s/EXAMPLE/paper.pdf?dl=0">Draft</a>]</p>
+        <p class="abstract">Abstract: a few sentences summarizing the question, method, and main finding.</p>
+      </article>
+      <article class="paper">
+        <h3 class="paper-title">Title of Working Paper Two</h3>
+        <p class="paper-meta">Solo-authored [<span class="soon">Draft coming soon</span>]</p>
+        <p class="abstract">Abstract: a few sentences summarizing the question, method, and main finding.</p>
+      </article>
+    </section>
+
+    <section>
+      <h2>Publications</h2>
+      <article class="paper">
+        <h3 class="paper-title">Title of Published Paper</h3>
+        <p class="paper-meta">with <a href="https://example.com/coauthor1">Coauthor One</a>. <em>Journal Name</em>, 2025. [<a href="https://www.dropbox.com/s/EXAMPLE/paper.pdf?dl=0">Draft</a>]</p>
+        <p class="abstract">Abstract: a few sentences summarizing the question, method, and main finding.</p>
+      </article>
+      <article class="paper">
+        <h3 class="paper-title">Title of Published Paper</h3>
+        <p class="paper-meta">with <a href="https://example.com/coauthor1">Coauthor One</a> and <a href="https://example.com/coauthor2">Coauthor Two</a>. <em>Journal Name</em>, 2024. [<a href="https://www.dropbox.com/s/EXAMPLE/paper.pdf?dl=0">Draft</a>]</p>
+        <p class="abstract">Abstract: a few sentences summarizing the question, method, and main finding.</p>
+      </article>
+    </section>
+
+    <section>
+      <h2>Works in Progress</h2>
+      <article class="paper">
+        <h3 class="paper-title">Title of Work in Progress</h3>
+        <p class="paper-meta">with <a href="https://example.com/coauthor1">Coauthor One</a></p>
+        <p class="abstract">Abstract: a few sentences summarizing the question, method, and main finding.</p>
+      </article>
+    </section>
+
+    <!-- To add a paper, copy an <article class="paper"> block.
+         Draft options: [<a href="DROPBOX LINK">Draft</a>]  or  [<span class="soon">Draft coming soon</span>]  or delete the bracket entirely. -->
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Samuel Messer</p>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

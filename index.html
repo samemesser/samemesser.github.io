@@ -3,73 +3,44 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Your Name</title>
-  <meta name="description" content="Personal site of Your Name.">
+  <title>Samuel Messer</title>
+  <meta name="description" content="Personal site of Samuel Messer.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="#top">Your Name</a>
+    <a class="brand" href="index.html">Samuel Messer</a>
     <nav>
-      <a href="#about">About</a>
-      <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
+      <a href="index.html" class="active">Home</a>
+      <a href="research.html">Research</a>
+      <a href="cv.html">CV</a>
+      <a href="contact.html">Contact</a>
     </nav>
   </header>
 
-  <main id="top">
-    <section class="hero">
-      <h1>Hi, I'm Your Name.</h1>
-      <p class="lead">One sentence about what you do, e.g. "I'm a designer who loves building thoughtful tools."</p>
-      <p><a class="button" href="#contact">Get in touch</a></p>
-    </section>
-
-    <section id="about">
-      <h2>About</h2>
-      <p>A short paragraph about you: where you're based, what you care about, what you're working on right now.</p>
-    </section>
-
-    <section id="experience">
-      <h2>Experience</h2>
-      <div class="item">
-        <div class="item-head"><h3>Job Title, Company</h3><span class="dates">2022 – Present</span></div>
-        <p>One or two lines on what you did and the impact it had.</p>
+  <main>
+    <section class="home">
+      <div class="home-grid">
+        <div class="photo">
+          <img src="photo.jpg" alt="Photo of Samuel Messer">
+        </div>
+        <div class="intro">
+          <h1>Samuel Messer</h1>
+          <p>A few sentences about you: your position and institution, what you research, and what you are working on right now.</p>
+          <p>One more sentence on your interests or what you are looking for.</p>
+        </div>
       </div>
-      <div class="item">
-        <div class="item-head"><h3>Job Title, Company</h3><span class="dates">2019 – 2022</span></div>
-        <p>One or two lines on what you did and the impact it had.</p>
-      </div>
-      <h3 class="sub">Education</h3>
-      <div class="item">
-        <div class="item-head"><h3>Degree, School</h3><span class="dates">2015 – 2019</span></div>
-      </div>
-    </section>
-
-    <section id="projects">
-      <h2>Projects</h2>
-      <div class="item">
-        <h3><a href="#">Project name</a></h3>
-        <p>What it is and why you made it.</p>
-      </div>
-      <div class="item">
-        <h3><a href="#">Project name</a></h3>
-        <p>What it is and why you made it.</p>
-      </div>
-    </section>
-
-    <section id="contact">
-      <h2>Contact</h2>
-      <ul class="links">
-        <li><a href="mailto:you@example.com">you@example.com</a></li>
-        <li><a href="https://github.com/samemesser">GitHub</a></li>
+      <ul class="home-links">
+        <li><a href="cv.html">CV</a></li>
+        <li><a href="mailto:you@example.com">Email</a></li>
+        <li><a href="https://scholar.google.com/citations?user=YOUR_ID">Google Scholar</a></li>
         <li><a href="https://www.linkedin.com/in/your-handle">LinkedIn</a></li>
       </ul>
     </section>
   </main>
 
   <footer>
-    <p>&copy; <span id="year"></span> Your Name</p>
+    <p>&copy; <span id="year"></span> Samuel Messer</p>
   </footer>
   <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>

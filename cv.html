@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CV | Samuel Messer</title>
+  <meta name="description" content="Personal site of Samuel Messer.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">Samuel Messer</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="research.html">Research</a>
+      <a href="cv.html" class="active">CV</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="cv-page">
+      <h1 class="page-title">CV</h1>
+      <p class="cv-links">
+        <a href="https://www.dropbox.com/s/EXAMPLE/cv.pdf?dl=0" target="_blank" rel="noopener">Open in new tab</a> &middot;
+        <a href="https://www.dropbox.com/s/EXAMPLE/cv.pdf?dl=1">Download PDF</a>
+      </p>
+      <!-- Replace EXAMPLE/cv.pdf in the three links on this page with your Dropbox share link path.
+           Keep ?raw=1 on the embed (iframe) link so the PDF displays inline. -->
+      <div class="cv-frame">
+        <iframe src="https://www.dropbox.com/s/EXAMPLE/cv.pdf?raw=1" title="Samuel Messer CV"></iframe>
+      </div>
+      <p class="meta cv-fallback">If the CV doesn't display, use "Open in new tab" above.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Samuel Messer</p>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
